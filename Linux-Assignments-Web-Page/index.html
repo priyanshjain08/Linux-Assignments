@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linux Assignments | Priyansh Jain</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>Linux Assignments</header>
+
+  <div id="desktop">
+    <div id="welcome">
+      <b>Welcome 👋</b>
+      <span>Open an assignment from the dock below</span>
+    </div>
+
+    <!-- The window -->
+    <div id="window" hidden>
+      <div id="titlebar">
+        <button id="close" title="Close"></button>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span id="win-path"></span>
+      </div>
+      <div id="body">
+        <div id="sidebar"></div>
+        <div id="main"></div>
+      </div>
+    </div>
+
+    <!-- The dock -->
+    <div id="dock"></div>
+  </div>
+
+  <footer>Crafted with ❤️ by Priyansh Jain</footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
